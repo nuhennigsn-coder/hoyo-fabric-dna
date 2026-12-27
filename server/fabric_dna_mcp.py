@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prompt_dna_architect as pda
 import pattern_dna_engine as pde
 import hoyo_fabric_dna_shader as shader
+import engine_exporter as ee
 
 
 TOOLS = [
@@ -153,6 +154,21 @@ TOOLS = [
             },
         },
     },
+    {
+        "name": "export_for_engine",
+        "description": "Repack a 7-channel Pattern DNA bundle into native textures for zzz, wwmi, hsr, genshin, liltoon, or all.",
+        "inputSchema": {
+            "type": "object",
+            "required": ["bundle_dir", "name"],
+            "properties": {
+                "bundle_dir": {"type": "string"},
+                "name": {"type": "string"},
+                "target": {"type": "string", "default": "all", "description": "zzz | wwmi | hsr | genshin | liltoon | all"},
+                "out_dir": {"type": "string"},
+                "fabric_class": {"type": "string"},
+            },
+        },
+    },
 ]
 
 
@@ -226,6 +242,22 @@ def _handle_call(name, args):
             bundle_dir=args["bundle_dir"],
             name=args["name"],
         )
+    if name == "export_for_engine":
+        target = str(args.get("target", "all")).lower()
+        if target == "all":
+            return ee.export_all_engines(
+                bundle_dir=args["bundle_dir"],
+                name=args["name"],
+                out_root=args.get("out_dir"),
+                fabric_class=args.get("fabric_class"),
+            )
+        return ee.export_for_engine(
+            bundle_dir=args["bundle_dir"],
+            name=args["name"],
+            target=target,
+            out_dir=args.get("out_dir"),
+            fabric_class=args.get("fabric_class"),
+        )
     raise ValueError(f"Unknown tool: {name}")
 
 
@@ -244,7 +276,7 @@ def main():
                 "result": {
                     "protocolVersion": "2024-11-05",
                     "capabilities": {"tools": {}},
-                    "serverInfo": {"name": "hoyo-fabric-dna", "version": "3.0.0"},
+                    "serverInfo": {"name": "hoyo-fabric-dna", "version": "3.2.0"},
                 },
             }
         elif method == "notifications/initialized":
