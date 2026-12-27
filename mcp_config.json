@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hoyo-fabric-dna": {
+      "command": "python3",
+      "args": [
+        "/home/antigravity/hoyo-fabric-dna/server/fabric_dna_mcp.py"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

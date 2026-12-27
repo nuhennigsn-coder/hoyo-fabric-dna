@@ -1,0 +1,45 @@
+{
+  "version": "3.0.0",
+  "name": "baroque_fold_sheen",
+  "mode": "fold_sheen",
+  "fabric_class": "silk_satin",
+  "source": "assets/bundles/baroque_atlas/_sliced_raw/baroque_fold_sheen_raw.png",
+  "resolution": [
+    1024,
+    240
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_neutral_value.png",
+    "ink_lineart": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_ink_lineart.png",
+    "height_relief": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_height_relief.png",
+    "normal_gl": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_normal_gl.png",
+    "flow_dir": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_flow_dir.png",
+    "alpha_cutout": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_alpha_cutout.png",
+    "ilm_mask": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_ilm_mask.png"
+  },
+  "shader_contract_path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_shader_contract.json",
+  "qa": {
+    "resolution": [
+      1024,
+      240
+    ],
+    "avg_u_seam_diff_255": 1.55,
+    "u_interior_step_255": 9.08,
+    "u_seam_ratio": 0.17,
+    "avg_v_seam_diff_255": 61.36,
+    "v_interior_step_255": 1.85,
+    "v_seam_ratio": 33.19,
+    "dynamic_range_255": 255.0,
+    "ink_coverage_pct": 13.82,
+    "transparent_alpha_pct": 0.0,
+    "flow_anisotropy_mean": 0.618,
+    "flow_anisotropy_p90": 0.996,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

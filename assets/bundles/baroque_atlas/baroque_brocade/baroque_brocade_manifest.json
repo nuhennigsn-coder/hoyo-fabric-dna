@@ -1,0 +1,45 @@
+{
+  "version": "3.0.0",
+  "name": "baroque_brocade",
+  "mode": "brocade",
+  "fabric_class": "brocade_gold",
+  "source": "assets/bundles/baroque_atlas/_sliced_raw/baroque_brocade_raw.png",
+  "resolution": [
+    1024,
+    240
+  ],
+  "blend_u": true,
+  "blend_v": true,
+  "channels": {
+    "neutral_value": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_neutral_value.png",
+    "ink_lineart": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_ink_lineart.png",
+    "height_relief": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_height_relief.png",
+    "normal_gl": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_normal_gl.png",
+    "flow_dir": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_flow_dir.png",
+    "alpha_cutout": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_alpha_cutout.png",
+    "ilm_mask": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_ilm_mask.png"
+  },
+  "shader_contract_path": "assets/bundles/baroque_atlas/baroque_brocade/baroque_brocade_shader_contract.json",
+  "qa": {
+    "resolution": [
+      1024,
+      240
+    ],
+    "avg_u_seam_diff_255": 9.7,
+    "u_interior_step_255": 24.89,
+    "u_seam_ratio": 0.39,
+    "avg_v_seam_diff_255": 16.02,
+    "v_interior_step_255": 24.42,
+    "v_seam_ratio": 0.66,
+    "dynamic_range_255": 255.0,
+    "ink_coverage_pct": 53.13,
+    "transparent_alpha_pct": 0.0,
+    "flow_anisotropy_mean": 0.384,
+    "flow_anisotropy_p90": 0.804,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

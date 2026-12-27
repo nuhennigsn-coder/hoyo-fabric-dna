@@ -1,0 +1,140 @@
+{
+  "version": "3.0.0",
+  "name": "baroque_fold_sheen",
+  "mode": "fold_sheen",
+  "fabric_class": "silk_satin",
+  "resolution": [
+    1024,
+    240
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_neutral_value.png",
+      "filename": "baroque_fold_sheen_neutral_value.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (normalized luminance value for tri-tone ramp)"
+    },
+    "ink_lineart": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_ink_lineart.png",
+      "filename": "baroque_fold_sheen_ink_lineart.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (RGB=0 black base, A=hue-shiftable anime ink weight)"
+    },
+    "height_relief": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_height_relief.png",
+      "filename": "baroque_fold_sheen_height_relief.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (height relief for displacement/micro-bevel)"
+    },
+    "normal_gl": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_normal_gl.png",
+      "filename": "baroque_fold_sheen_normal_gl.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (OpenGL tangent-space normal: R=+X, G=+Y, B=+Z)"
+    },
+    "flow_dir": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_flow_dir.png",
+      "filename": "baroque_fold_sheen_flow_dir.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (R=0.5+0.5*cos(2*theta), G=0.5+0.5*sin(2*theta), B=anisotropy_confidence)"
+    },
+    "alpha_cutout": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_alpha_cutout.png",
+      "filename": "baroque_fold_sheen_alpha_cutout.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (opacity/sheer cutout mask)"
+    },
+    "ilm_mask": {
+      "path": "assets/bundles/baroque_atlas/baroque_fold_sheen/baroque_fold_sheen_ilm_mask.png",
+      "filename": "baroque_fold_sheen_ilm_mask.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (R=Sheen, G=ShadowBias, B=MetallicID, A=Alpha)"
+    }
+  },
+  "shader_defaults": {
+    "uv_repeat": [
+      1,
+      1
+    ],
+    "normal_strength": 1.6,
+    "sheen_width": 0.28,
+    "sheen_intensity": 0.85,
+    "ink_weight": 0.45,
+    "metallic_strength": 0.0,
+    "rim_strength": 0.55,
+    "anisotropy_strength": 0.92,
+    "shadow_bias_scale": 0.85,
+    "alpha_mode": "OPAQUE",
+    "ilm_target_ranges": {
+      "R_sheen": [
+        0.45,
+        0.96
+      ],
+      "G_shadow_bias": [
+        0.38,
+        0.95
+      ],
+      "B_metallic_id": [
+        0.0,
+        0.05
+      ]
+    },
+    "ilm_measured_stats": {
+      "R_sheen": {
+        "min": 0.45,
+        "mean": 0.551,
+        "p90": 0.738,
+        "max": 0.96
+      },
+      "G_shadow_bias": {
+        "min": 0.38,
+        "mean": 0.627,
+        "p90": 0.775,
+        "max": 0.95
+      },
+      "B_metallic_id": {
+        "min": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "A_alpha": {
+        "min": 1.0,
+        "mean": 1.0,
+        "p90": 1.0,
+        "max": 1.0
+      }
+    }
+  },
+  "qa": {
+    "resolution": [
+      1024,
+      240
+    ],
+    "avg_u_seam_diff_255": 1.55,
+    "u_interior_step_255": 9.08,
+    "u_seam_ratio": 0.17,
+    "avg_v_seam_diff_255": 61.36,
+    "v_interior_step_255": 1.85,
+    "v_seam_ratio": 33.19,
+    "dynamic_range_255": 255.0,
+    "ink_coverage_pct": 13.82,
+    "transparent_alpha_pct": 0.0,
+    "flow_anisotropy_mean": 0.618,
+    "flow_anisotropy_p90": 0.996,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

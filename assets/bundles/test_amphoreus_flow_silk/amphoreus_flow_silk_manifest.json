@@ -1,0 +1,45 @@
+{
+  "version": "3.0.0",
+  "name": "amphoreus_flow_silk",
+  "mode": "fold_sheen",
+  "fabric_class": "silk_satin",
+  "source": "/home/antigravity/hoyo-fabric-dna/assets/raw/test_amphoreus_flow_silk.jpg",
+  "resolution": [
+    1344,
+    756
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_neutral_value.png",
+    "ink_lineart": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_ink_lineart.png",
+    "height_relief": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_height_relief.png",
+    "normal_gl": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_normal_gl.png",
+    "flow_dir": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_flow_dir.png",
+    "alpha_cutout": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_alpha_cutout.png",
+    "ilm_mask": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_ilm_mask.png"
+  },
+  "shader_contract_path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_amphoreus_flow_silk/amphoreus_flow_silk_shader_contract.json",
+  "qa": {
+    "resolution": [
+      1344,
+      756
+    ],
+    "avg_u_seam_diff_255": 4.23,
+    "u_interior_step_255": 7.05,
+    "u_seam_ratio": 0.6,
+    "avg_v_seam_diff_255": 7.72,
+    "v_interior_step_255": 2.23,
+    "v_seam_ratio": 3.46,
+    "dynamic_range_255": 255.0,
+    "ink_coverage_pct": 4.55,
+    "transparent_alpha_pct": 0.0,
+    "flow_anisotropy_mean": 0.603,
+    "flow_anisotropy_p90": 0.996,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

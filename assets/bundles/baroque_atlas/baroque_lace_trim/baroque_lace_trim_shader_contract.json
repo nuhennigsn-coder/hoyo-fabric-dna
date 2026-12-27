@@ -1,0 +1,140 @@
+{
+  "version": "3.0.0",
+  "name": "baroque_lace_trim",
+  "mode": "lace_trim",
+  "fabric_class": "lace_sheer",
+  "resolution": [
+    1024,
+    240
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_neutral_value.png",
+      "filename": "baroque_lace_trim_neutral_value.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (normalized luminance value for tri-tone ramp)"
+    },
+    "ink_lineart": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_ink_lineart.png",
+      "filename": "baroque_lace_trim_ink_lineart.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (RGB=0 black base, A=hue-shiftable anime ink weight)"
+    },
+    "height_relief": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_height_relief.png",
+      "filename": "baroque_lace_trim_height_relief.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (height relief for displacement/micro-bevel)"
+    },
+    "normal_gl": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_normal_gl.png",
+      "filename": "baroque_lace_trim_normal_gl.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (OpenGL tangent-space normal: R=+X, G=+Y, B=+Z)"
+    },
+    "flow_dir": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_flow_dir.png",
+      "filename": "baroque_lace_trim_flow_dir.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (R=0.5+0.5*cos(2*theta), G=0.5+0.5*sin(2*theta), B=anisotropy_confidence)"
+    },
+    "alpha_cutout": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_alpha_cutout.png",
+      "filename": "baroque_lace_trim_alpha_cutout.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (opacity/sheer cutout mask)"
+    },
+    "ilm_mask": {
+      "path": "assets/bundles/baroque_atlas/baroque_lace_trim/baroque_lace_trim_ilm_mask.png",
+      "filename": "baroque_lace_trim_ilm_mask.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (R=Sheen, G=ShadowBias, B=MetallicID, A=Alpha)"
+    }
+  },
+  "shader_defaults": {
+    "uv_repeat": [
+      4,
+      1
+    ],
+    "normal_strength": 2.2,
+    "sheen_width": 0.42,
+    "sheen_intensity": 0.52,
+    "ink_weight": 0.5,
+    "metallic_strength": 0.35,
+    "rim_strength": 0.62,
+    "anisotropy_strength": 0.4,
+    "shadow_bias_scale": 0.75,
+    "alpha_mode": "CLIP",
+    "ilm_target_ranges": {
+      "R_sheen": [
+        0.18,
+        0.78
+      ],
+      "G_shadow_bias": [
+        0.55,
+        0.98
+      ],
+      "B_metallic_id": [
+        0.0,
+        0.6
+      ]
+    },
+    "ilm_measured_stats": {
+      "R_sheen": {
+        "min": 0.0,
+        "mean": 0.164,
+        "p90": 0.383,
+        "max": 0.437
+      },
+      "G_shadow_bias": {
+        "min": 0.632,
+        "mean": 0.815,
+        "p90": 0.876,
+        "max": 0.973
+      },
+      "B_metallic_id": {
+        "min": 0.0,
+        "mean": 0.011,
+        "p90": 0.037,
+        "max": 0.311
+      },
+      "A_alpha": {
+        "min": 0.0,
+        "mean": 0.33,
+        "p90": 0.72,
+        "max": 0.72
+      }
+    }
+  },
+  "qa": {
+    "resolution": [
+      1024,
+      240
+    ],
+    "avg_u_seam_diff_255": 5.06,
+    "u_interior_step_255": 3.0,
+    "u_seam_ratio": 1.69,
+    "avg_v_seam_diff_255": 23.32,
+    "v_interior_step_255": 2.95,
+    "v_seam_ratio": 7.9,
+    "dynamic_range_255": 121.0,
+    "ink_coverage_pct": 20.68,
+    "transparent_alpha_pct": 55.86,
+    "flow_anisotropy_mean": 0.255,
+    "flow_anisotropy_p90": 0.698,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

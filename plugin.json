@@ -1,0 +1,6 @@
+{
+  "name": "hoyo-fabric-dna",
+  "version": "1.0.0",
+  "description": "Elevated AI Pattern-DNA texture studio for HoYoverse-style 3D anime clothing using Nano Banana. Generates color-agnostic, hair-style directional & toroidal seamless Pattern DNA sheets decomposed into neutral value, ink lineart, height relief, alpha cutout, and ILM fabric sheen masks for unlimited real-time recoloring and UV reuse.",
+  "entry": "server/fabric_dna_mcp.py"
+}

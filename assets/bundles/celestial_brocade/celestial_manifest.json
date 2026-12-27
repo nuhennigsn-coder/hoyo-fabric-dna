@@ -1,0 +1,45 @@
+{
+  "version": "3.0.0",
+  "name": "celestial",
+  "mode": "brocade",
+  "fabric_class": "brocade_gold",
+  "source": "assets/raw/dna_brocade_celestial.jpg",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "blend_u": true,
+  "blend_v": true,
+  "channels": {
+    "neutral_value": "assets/bundles/celestial_brocade/celestial_neutral_value.png",
+    "ink_lineart": "assets/bundles/celestial_brocade/celestial_ink_lineart.png",
+    "height_relief": "assets/bundles/celestial_brocade/celestial_height_relief.png",
+    "normal_gl": "assets/bundles/celestial_brocade/celestial_normal_gl.png",
+    "flow_dir": "assets/bundles/celestial_brocade/celestial_flow_dir.png",
+    "alpha_cutout": "assets/bundles/celestial_brocade/celestial_alpha_cutout.png",
+    "ilm_mask": "assets/bundles/celestial_brocade/celestial_ilm_mask.png"
+  },
+  "shader_contract_path": "assets/bundles/celestial_brocade/celestial_shader_contract.json",
+  "qa": {
+    "resolution": [
+      2048,
+      2048
+    ],
+    "avg_u_seam_diff_255": 8.78,
+    "u_interior_step_255": 17.67,
+    "u_seam_ratio": 0.5,
+    "avg_v_seam_diff_255": 8.61,
+    "v_interior_step_255": 17.92,
+    "v_seam_ratio": 0.48,
+    "dynamic_range_255": 255.0,
+    "ink_coverage_pct": 42.5,
+    "transparent_alpha_pct": 0.0,
+    "flow_anisotropy_mean": 0.366,
+    "flow_anisotropy_p90": 0.671,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

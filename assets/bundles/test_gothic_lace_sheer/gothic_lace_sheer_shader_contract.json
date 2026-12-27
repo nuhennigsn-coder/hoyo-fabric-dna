@@ -1,0 +1,140 @@
+{
+  "version": "3.0.0",
+  "name": "gothic_lace_sheer",
+  "mode": "lace_trim",
+  "fabric_class": "lace_sheer",
+  "resolution": [
+    1344,
+    756
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_neutral_value.png",
+      "filename": "gothic_lace_sheer_neutral_value.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (normalized luminance value for tri-tone ramp)"
+    },
+    "ink_lineart": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_ink_lineart.png",
+      "filename": "gothic_lace_sheer_ink_lineart.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (RGB=0 black base, A=hue-shiftable anime ink weight)"
+    },
+    "height_relief": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_height_relief.png",
+      "filename": "gothic_lace_sheer_height_relief.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (height relief for displacement/micro-bevel)"
+    },
+    "normal_gl": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_normal_gl.png",
+      "filename": "gothic_lace_sheer_normal_gl.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (OpenGL tangent-space normal: R=+X, G=+Y, B=+Z)"
+    },
+    "flow_dir": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_flow_dir.png",
+      "filename": "gothic_lace_sheer_flow_dir.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGB (R=0.5+0.5*cos(2*theta), G=0.5+0.5*sin(2*theta), B=anisotropy_confidence)"
+    },
+    "alpha_cutout": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_alpha_cutout.png",
+      "filename": "gothic_lace_sheer_alpha_cutout.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "L (opacity/sheer cutout mask)"
+    },
+    "ilm_mask": {
+      "path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_ilm_mask.png",
+      "filename": "gothic_lace_sheer_ilm_mask.png",
+      "colorspace": "Non-Color",
+      "format": "PNG",
+      "encoding": "RGBA (R=Sheen, G=ShadowBias, B=MetallicID, A=Alpha)"
+    }
+  },
+  "shader_defaults": {
+    "uv_repeat": [
+      4,
+      1
+    ],
+    "normal_strength": 2.2,
+    "sheen_width": 0.42,
+    "sheen_intensity": 0.52,
+    "ink_weight": 0.5,
+    "metallic_strength": 0.35,
+    "rim_strength": 0.62,
+    "anisotropy_strength": 0.4,
+    "shadow_bias_scale": 0.75,
+    "alpha_mode": "CLIP",
+    "ilm_target_ranges": {
+      "R_sheen": [
+        0.18,
+        0.78
+      ],
+      "G_shadow_bias": [
+        0.55,
+        0.98
+      ],
+      "B_metallic_id": [
+        0.0,
+        0.6
+      ]
+    },
+    "ilm_measured_stats": {
+      "R_sheen": {
+        "min": 0.0,
+        "mean": 0.077,
+        "p90": 0.364,
+        "max": 0.406
+      },
+      "G_shadow_bias": {
+        "min": 0.633,
+        "mean": 0.823,
+        "p90": 0.845,
+        "max": 0.917
+      },
+      "B_metallic_id": {
+        "min": 0.0,
+        "mean": 0.002,
+        "p90": 0.0,
+        "max": 0.217
+      },
+      "A_alpha": {
+        "min": 0.0,
+        "mean": 0.156,
+        "p90": 0.72,
+        "max": 0.72
+      }
+    }
+  },
+  "qa": {
+    "resolution": [
+      1344,
+      756
+    ],
+    "avg_u_seam_diff_255": 0.55,
+    "u_interior_step_255": 1.13,
+    "u_seam_ratio": 0.48,
+    "avg_v_seam_diff_255": 0.0,
+    "v_interior_step_255": 1.12,
+    "v_seam_ratio": 0.0,
+    "dynamic_range_255": 84.0,
+    "ink_coverage_pct": 6.24,
+    "transparent_alpha_pct": 78.95,
+    "flow_anisotropy_mean": 0.09,
+    "flow_anisotropy_p90": 0.373,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}

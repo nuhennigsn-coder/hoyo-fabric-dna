@@ -1,0 +1,45 @@
+{
+  "version": "3.0.0",
+  "name": "gothic_lace_sheer",
+  "mode": "lace_trim",
+  "fabric_class": "lace_sheer",
+  "source": "/home/antigravity/hoyo-fabric-dna/assets/raw/test_gothic_lace_sheer.jpg",
+  "resolution": [
+    1344,
+    756
+  ],
+  "blend_u": true,
+  "blend_v": false,
+  "channels": {
+    "neutral_value": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_neutral_value.png",
+    "ink_lineart": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_ink_lineart.png",
+    "height_relief": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_height_relief.png",
+    "normal_gl": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_normal_gl.png",
+    "flow_dir": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_flow_dir.png",
+    "alpha_cutout": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_alpha_cutout.png",
+    "ilm_mask": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_ilm_mask.png"
+  },
+  "shader_contract_path": "/home/antigravity/hoyo-fabric-dna/assets/bundles/test_gothic_lace_sheer/gothic_lace_sheer_shader_contract.json",
+  "qa": {
+    "resolution": [
+      1344,
+      756
+    ],
+    "avg_u_seam_diff_255": 0.55,
+    "u_interior_step_255": 1.13,
+    "u_seam_ratio": 0.48,
+    "avg_v_seam_diff_255": 0.0,
+    "v_interior_step_255": 1.12,
+    "v_seam_ratio": 0.0,
+    "dynamic_range_255": 84.0,
+    "ink_coverage_pct": 6.24,
+    "transparent_alpha_pct": 78.95,
+    "flow_anisotropy_mean": 0.09,
+    "flow_anisotropy_p90": 0.373,
+    "all_7_channels_present": true,
+    "shader_contract_present": true,
+    "seamless_u_pass": true,
+    "seamless_v_pass": true,
+    "qa_pass": true
+  }
+}
